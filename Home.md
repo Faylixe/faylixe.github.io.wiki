@@ -1,4 +1,8 @@
 
+## Hadoop
+
+- [Ambari server deadlock Hortonworks](https://community.hortonworks.com/questions/213087/ambari-server-deadlocks.html)
+- [Ambari server deadlock JIRA](https://issues.apache.org/jira/browse/AMBARI-24534)
 
 ## Database
 
